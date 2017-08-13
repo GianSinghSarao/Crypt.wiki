@@ -1,5 +1,3 @@
-# crypt
-##### A Simple Script That Quickly Encrypts Text Into An Unreadable Incoherent String Of Chars And Back Again.
 ### Disclaimer
 
 > crypt, Despite its Name, __Is Not Secure__. It Is Not To Be Used In Any Place Where __Any Form__ Of Sensitive Data Is Being Transferred Or Stored. It Is Easy To Break And Can Be Broken Quickly Using A Simple Brute-Force Attack.
@@ -33,8 +31,3 @@ crypt("{{foo}}","{{bar}}");
 ```
 
 The Key Can Be Anything But A Long Key Is Usually Better.
-
-## License
-This Tiny Snippet Of Code Is Licensed Under The MIT License. This Is A Short And Simple Permissive License Which Only Requires Preservation Of Copyright And License Notices. 
-Basically, In Your Code Write A Little Comment Stating That I Made This Snippet Of Code.
-Take A Look At The [License](LICENSE) For The Exact Conditions
